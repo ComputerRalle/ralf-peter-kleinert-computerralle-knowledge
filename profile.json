@@ -31,6 +31,7 @@
     "dnbPublications": "https://knowledge.ralf-peter-kleinert.de/publications.json"
   },
   "contentDirectories": {
+    "blogArticles": "https://knowledge.ralf-peter-kleinert.de/blogartikel.json",
     "transparency": "https://knowledge.ralf-peter-kleinert.de/transparenz.json",
     "courses": "https://knowledge.ralf-peter-kleinert.de/lehrgaenge-und-kurse.json",
     "books": "https://knowledge.ralf-peter-kleinert.de/books.json",
@@ -78,7 +79,7 @@
     "Downloads",
     "Kurse"
   ],
-  "updatedAt": "2026-10-21",
+  "updatedAt": "2026-12-05",
   "contact": {
     "email": "digitaleasy@ralf-peter-kleinert.de",
     "telephone": "+491632204923",

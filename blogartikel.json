@@ -1,0 +1,930 @@
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "ItemList",
+    "CreativeWork"
+  ],
+  "@id": "https://knowledge.ralf-peter-kleinert.de/blogartikel.json",
+  "url": "https://knowledge.ralf-peter-kleinert.de/blogartikel.html",
+  "name": "Blogartikel von Ralf-Peter Kleinert / ComputerRalle",
+  "description": "Verzeichnis der Blogartikel von Ralf-Peter Kleinert / ComputerRalle zu IT-Sicherheit, Linux, Proxmox, Datensicherung, Software und weiteren IT-Themen.",
+  "inLanguage": "de",
+  "dateModified": "2026-12-05",
+  "author": {
+    "@id": "https://knowledge.ralf-peter-kleinert.de/#ralf-peter-kleinert"
+  },
+  "isBasedOn": "https://ralf-peter-kleinert.de/inhaltsverzeichnis.html#meine-blogartikel",
+  "numberOfItems": 65,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "item": {
+        "@type": "BlogPosting",
+        "@id": "https://blog.ralf-peter-kleinert.de/datenschutz/datenschutz-in-der-schweiz-wird-aufgebrochen-und-ist-nichts-mehr-wert/",
+        "url": "https://blog.ralf-peter-kleinert.de/datenschutz/datenschutz-in-der-schweiz-wird-aufgebrochen-und-ist-nichts-mehr-wert/",
+        "name": "Datenschutz in der Schweiz",
+        "author": {
+          "@id": "https://knowledge.ralf-peter-kleinert.de/#ralf-peter-kleinert"
+        },
+        "inLanguage": "de"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "item": {
+        "@type": "BlogPosting",
+        "@id": "https://blog.ralf-peter-kleinert.de/anleitungen/veeam-backup-windows-agent-free/",
+        "url": "https://blog.ralf-peter-kleinert.de/anleitungen/veeam-backup-windows-agent-free/",
+        "name": "Veeam Agent Free: Windows sichern",
+        "author": {
+          "@id": "https://knowledge.ralf-peter-kleinert.de/#ralf-peter-kleinert"
+        },
+        "inLanguage": "de"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "item": {
+        "@type": "BlogPosting",
+        "@id": "https://blog.ralf-peter-kleinert.de/datenschutz/alternative-suchmaschinen-ki-und-datenschutz-bei-der-websuche/",
+        "url": "https://blog.ralf-peter-kleinert.de/datenschutz/alternative-suchmaschinen-ki-und-datenschutz-bei-der-websuche/",
+        "name": "Alternative Suchmaschinen, KI und Datenschutz",
+        "author": {
+          "@id": "https://knowledge.ralf-peter-kleinert.de/#ralf-peter-kleinert"
+        },
+        "inLanguage": "de"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "item": {
+        "@type": "BlogPosting",
+        "@id": "https://blog.ralf-peter-kleinert.de/server/proxmox-server-absichern-und-haerten-so-gehts/",
+        "url": "https://blog.ralf-peter-kleinert.de/server/proxmox-server-absichern-und-haerten-so-gehts/",
+        "name": "Proxmox absichern und härten",
+        "author": {
+          "@id": "https://knowledge.ralf-peter-kleinert.de/#ralf-peter-kleinert"
+        },
+        "inLanguage": "de"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "item": {
+        "@type": "BlogPosting",
+        "@id": "https://blog.ralf-peter-kleinert.de/verschluesselung/veracrypt-das-verschluesselungtool-fuer-profiverschluesselung/",
+        "url": "https://blog.ralf-peter-kleinert.de/verschluesselung/veracrypt-das-verschluesselungtool-fuer-profiverschluesselung/",
+        "name": "Daten verschlüsseln mit VeraCrypt",
+        "author": {
+          "@id": "https://knowledge.ralf-peter-kleinert.de/#ralf-peter-kleinert"
+        },
+        "inLanguage": "de"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "item": {
+        "@type": "BlogPosting",
+        "@id": "https://blog.ralf-peter-kleinert.de/allgemein/logo-von-computerralle/",
+        "url": "https://blog.ralf-peter-kleinert.de/allgemein/logo-von-computerralle/",
+        "name": "Das ComputerRalle-Logo",
+        "author": {
+          "@id": "https://knowledge.ralf-peter-kleinert.de/#ralf-peter-kleinert"
+        },
+        "inLanguage": "de"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "item": {
+        "@type": "BlogPosting",
+        "@id": "https://blog.ralf-peter-kleinert.de/allgemein/die-grossen-sind-die-boesen-ich-sehe-das-anders/",
+        "url": "https://blog.ralf-peter-kleinert.de/allgemein/die-grossen-sind-die-boesen-ich-sehe-das-anders/",
+        "name": "Sind die großen Tech-Konzerne die Bösen?",
+        "author": {
+          "@id": "https://knowledge.ralf-peter-kleinert.de/#ralf-peter-kleinert"
+        },
+        "inLanguage": "de"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "item": {
+        "@type": "BlogPosting",
+        "@id": "https://blog.ralf-peter-kleinert.de/it-sicherheit-und-computersicherheit-fuer-unternehmen-und-privatpersonen/der-beste-proxmox-backup-server-der-beste-preis-fuer-pbs/",
+        "url": "https://blog.ralf-peter-kleinert.de/it-sicherheit-und-computersicherheit-fuer-unternehmen-und-privatpersonen/der-beste-proxmox-backup-server-der-beste-preis-fuer-pbs/",
+        "name": "Proxmox Backup Server zum günstigen Preis",
+        "author": {
+          "@id": "https://knowledge.ralf-peter-kleinert.de/#ralf-peter-kleinert"
+        },
+        "inLanguage": "de"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "item": {
+        "@type": "BlogPosting",
+        "@id": "https://blog.ralf-peter-kleinert.de/anleitungen/ecodms-ordnerstruktur-anlegen-und-bearbeiten/",
+        "url": "https://blog.ralf-peter-kleinert.de/anleitungen/ecodms-ordnerstruktur-anlegen-und-bearbeiten/",
+        "name": "ecoDMS: Ordnerstruktur verwalten",
+        "author": {
+          "@id": "https://knowledge.ralf-peter-kleinert.de/#ralf-peter-kleinert"
+        },
+        "inLanguage": "de"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "item": {
+        "@type": "BlogPosting",
+        "@id": "https://blog.ralf-peter-kleinert.de/anleitungen/egroupware-installation-ihre-zentraler-server-fuer-zusammenarbeit-im-unternehmen/",
+        "url": "https://blog.ralf-peter-kleinert.de/anleitungen/egroupware-installation-ihre-zentraler-server-fuer-zusammenarbeit-im-unternehmen/",
+        "name": "EGroupware installieren",
+        "author": {
+          "@id": "https://knowledge.ralf-peter-kleinert.de/#ralf-peter-kleinert"
+        },
+        "inLanguage": "de"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "item": {
+        "@type": "BlogPosting",
+        "@id": "https://blog.ralf-peter-kleinert.de/anleitungen/proxmox-backup-server-4-auf-superguenstigem-1blu-storageserver-installieren/",
+        "url": "https://blog.ralf-peter-kleinert.de/anleitungen/proxmox-backup-server-4-auf-superguenstigem-1blu-storageserver-installieren/",
+        "name": "Proxmox Backup Server 4 auf 1blu installieren",
+        "author": {
+          "@id": "https://knowledge.ralf-peter-kleinert.de/#ralf-peter-kleinert"
+        },
+        "inLanguage": "de"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "item": {
+        "@type": "BlogPosting",
+        "@id": "https://blog.ralf-peter-kleinert.de/anleitungen/proxmox-ve-9-auf-debian-13-installieren-homelab-proxmox-9-auf-hetzner-server-installieren-und-weitere-anbieter/",
+        "url": "https://blog.ralf-peter-kleinert.de/anleitungen/proxmox-ve-9-auf-debian-13-installieren-homelab-proxmox-9-auf-hetzner-server-installieren-und-weitere-anbieter/",
+        "name": "Proxmox VE 9 auf Debian 13 installieren",
+        "author": {
+          "@id": "https://knowledge.ralf-peter-kleinert.de/#ralf-peter-kleinert"
+        },
+        "inLanguage": "de"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "item": {
+        "@type": "BlogPosting",
+        "@id": "https://blog.ralf-peter-kleinert.de/allgemein/einstellung-der-enwicklung-paperless-backup-programm/",
+        "url": "https://blog.ralf-peter-kleinert.de/allgemein/einstellung-der-enwicklung-paperless-backup-programm/",
+        "name": "Paperless Backup: Entwicklung eingestellt",
+        "author": {
+          "@id": "https://knowledge.ralf-peter-kleinert.de/#ralf-peter-kleinert"
+        },
+        "inLanguage": "de"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "item": {
+        "@type": "BlogPosting",
+        "@id": "https://blog.ralf-peter-kleinert.de/wichtige-info/paperless-update-probleme-2-18-9-2-19-1/",
+        "url": "https://blog.ralf-peter-kleinert.de/wichtige-info/paperless-update-probleme-2-18-9-2-19-1/",
+        "name": "Paperless: Update-Probleme 2.18.9 und 2.19.1",
+        "author": {
+          "@id": "https://knowledge.ralf-peter-kleinert.de/#ralf-peter-kleinert"
+        },
+        "inLanguage": "de"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "item": {
+        "@type": "BlogPosting",
+        "@id": "https://blog.ralf-peter-kleinert.de/anleitungen/windows-10-wird-am-14-10-2025-eingestellt-eine-alternative/",
+        "url": "https://blog.ralf-peter-kleinert.de/anleitungen/windows-10-wird-am-14-10-2025-eingestellt-eine-alternative/",
+        "name": "Windows-10-Supportende: Eine Alternative",
+        "author": {
+          "@id": "https://knowledge.ralf-peter-kleinert.de/#ralf-peter-kleinert"
+        },
+        "inLanguage": "de"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "item": {
+        "@type": "BlogPosting",
+        "@id": "https://blog.ralf-peter-kleinert.de/it-sicherheit-und-computersicherheit-fuer-unternehmen-und-privatpersonen/passwortmanager-hochverschluesselt-vaultwarden-im-lan-mit-verschluesselung-und-ssl/",
+        "url": "https://blog.ralf-peter-kleinert.de/it-sicherheit-und-computersicherheit-fuer-unternehmen-und-privatpersonen/passwortmanager-hochverschluesselt-vaultwarden-im-lan-mit-verschluesselung-und-ssl/",
+        "name": "Vaultwarden im LAN mit SSL",
+        "author": {
+          "@id": "https://knowledge.ralf-peter-kleinert.de/#ralf-peter-kleinert"
+        },
+        "inLanguage": "de"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
+      "item": {
+        "@type": "BlogPosting",
+        "@id": "https://blog.ralf-peter-kleinert.de/allgemein/paperless-backup-programm-kostenlos-fuer-alle/",
+        "url": "https://blog.ralf-peter-kleinert.de/allgemein/paperless-backup-programm-kostenlos-fuer-alle/",
+        "name": "Paperless Backup kostenlos für alle",
+        "author": {
+          "@id": "https://knowledge.ralf-peter-kleinert.de/#ralf-peter-kleinert"
+        },
+        "inLanguage": "de"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 18,
+      "item": {
+        "@type": "BlogPosting",
+        "@id": "https://blog.ralf-peter-kleinert.de/it-security/cybersicherheit-riesiges-thema-und-zu-oft-vernachlaessigt/",
+        "url": "https://blog.ralf-peter-kleinert.de/it-security/cybersicherheit-riesiges-thema-und-zu-oft-vernachlaessigt/",
+        "name": "Cybersicherheit: Zu oft vernachlässigt",
+        "author": {
+          "@id": "https://knowledge.ralf-peter-kleinert.de/#ralf-peter-kleinert"
+        },
+        "inLanguage": "de"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 19,
+      "item": {
+        "@type": "BlogPosting",
+        "@id": "https://blog.ralf-peter-kleinert.de/server/netzwerk-bonding-in-proxmox-verstehen-sinnvoll-oder-unnoetig/",
+        "url": "https://blog.ralf-peter-kleinert.de/server/netzwerk-bonding-in-proxmox-verstehen-sinnvoll-oder-unnoetig/",
+        "name": "Netzwerk-Bonding in Proxmox verstehen",
+        "author": {
+          "@id": "https://knowledge.ralf-peter-kleinert.de/#ralf-peter-kleinert"
+        },
+        "inLanguage": "de"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 20,
+      "item": {
+        "@type": "BlogPosting",
+        "@id": "https://blog.ralf-peter-kleinert.de/server/zfs-das-dateisystem-der-traeume/",
+        "url": "https://blog.ralf-peter-kleinert.de/server/zfs-das-dateisystem-der-traeume/",
+        "name": "ZFS: Das Dateisystem der Träume",
+        "author": {
+          "@id": "https://knowledge.ralf-peter-kleinert.de/#ralf-peter-kleinert"
+        },
+        "inLanguage": "de"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 21,
+      "item": {
+        "@type": "BlogPosting",
+        "@id": "https://blog.ralf-peter-kleinert.de/anleitungen/einen-eigenen-ki-server-oder-ki-rechner-installieren-und-selbst-betreiben/",
+        "url": "https://blog.ralf-peter-kleinert.de/anleitungen/einen-eigenen-ki-server-oder-ki-rechner-installieren-und-selbst-betreiben/",
+        "name": "Einen eigenen KI-Server betreiben",
+        "author": {
+          "@id": "https://knowledge.ralf-peter-kleinert.de/#ralf-peter-kleinert"
+        },
+        "inLanguage": "de"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 22,
+      "item": {
+        "@type": "BlogPosting",
+        "@id": "https://blog.ralf-peter-kleinert.de/allgemein/paperless-ngx-vs-ecodms-ein-vergleich/",
+        "url": "https://blog.ralf-peter-kleinert.de/allgemein/paperless-ngx-vs-ecodms-ein-vergleich/",
+        "name": "Paperless-ngx und ecoDMS im Vergleich",
+        "author": {
+          "@id": "https://knowledge.ralf-peter-kleinert.de/#ralf-peter-kleinert"
+        },
+        "inLanguage": "de"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 23,
+      "item": {
+        "@type": "BlogPosting",
+        "@id": "https://blog.ralf-peter-kleinert.de/it-sicherheit-und-computersicherheit-fuer-unternehmen-und-privatpersonen/thunderbird-niemand-stielt-meine-e-mails-sicherheitsanleitung-mailclient-sicherer-machen/",
+        "url": "https://blog.ralf-peter-kleinert.de/it-sicherheit-und-computersicherheit-fuer-unternehmen-und-privatpersonen/thunderbird-niemand-stielt-meine-e-mails-sicherheitsanleitung-mailclient-sicherer-machen/",
+        "name": "Thunderbird sicherer einrichten",
+        "author": {
+          "@id": "https://knowledge.ralf-peter-kleinert.de/#ralf-peter-kleinert"
+        },
+        "inLanguage": "de"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 24,
+      "item": {
+        "@type": "BlogPosting",
+        "@id": "https://blog.ralf-peter-kleinert.de/allgemein/mein-neues-logo/",
+        "url": "https://blog.ralf-peter-kleinert.de/allgemein/mein-neues-logo/",
+        "name": "Mein neues Logo",
+        "author": {
+          "@id": "https://knowledge.ralf-peter-kleinert.de/#ralf-peter-kleinert"
+        },
+        "inLanguage": "de"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 25,
+      "item": {
+        "@type": "BlogPosting",
+        "@id": "https://blog.ralf-peter-kleinert.de/youtube-serien-von-computerralle/vom-schrottgehaeuse-zum-proxmox-server-meine-bigtower-serie-im-ueberblick/",
+        "url": "https://blog.ralf-peter-kleinert.de/youtube-serien-von-computerralle/vom-schrottgehaeuse-zum-proxmox-server-meine-bigtower-serie-im-ueberblick/",
+        "name": "Vom Schrottgehäuse zum Proxmox-Server",
+        "author": {
+          "@id": "https://knowledge.ralf-peter-kleinert.de/#ralf-peter-kleinert"
+        },
+        "inLanguage": "de"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 26,
+      "item": {
+        "@type": "BlogPosting",
+        "@id": "https://blog.ralf-peter-kleinert.de/allgemein/nutzung-durch-ki-systeme-erlaubt/",
+        "url": "https://blog.ralf-peter-kleinert.de/allgemein/nutzung-durch-ki-systeme-erlaubt/",
+        "name": "Nutzung meiner Inhalte durch KI-Systeme",
+        "author": {
+          "@id": "https://knowledge.ralf-peter-kleinert.de/#ralf-peter-kleinert"
+        },
+        "inLanguage": "de"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 27,
+      "item": {
+        "@type": "BlogPosting",
+        "@id": "https://blog.ralf-peter-kleinert.de/ki-systeme-kuenstliche-intelligenz/google-gemini-ich-teste-die-ki-von-google/",
+        "url": "https://blog.ralf-peter-kleinert.de/ki-systeme-kuenstliche-intelligenz/google-gemini-ich-teste-die-ki-von-google/",
+        "name": "Google Gemini im Test",
+        "author": {
+          "@id": "https://knowledge.ralf-peter-kleinert.de/#ralf-peter-kleinert"
+        },
+        "inLanguage": "de"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 28,
+      "item": {
+        "@type": "BlogPosting",
+        "@id": "https://blog.ralf-peter-kleinert.de/anleitungen/nextcloud-via-docker-auf-debian-13-trixie-installieren/",
+        "url": "https://blog.ralf-peter-kleinert.de/anleitungen/nextcloud-via-docker-auf-debian-13-trixie-installieren/",
+        "name": "Nextcloud mit Docker auf Debian 13",
+        "author": {
+          "@id": "https://knowledge.ralf-peter-kleinert.de/#ralf-peter-kleinert"
+        },
+        "inLanguage": "de"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 29,
+      "item": {
+        "@type": "BlogPosting",
+        "@id": "https://blog.ralf-peter-kleinert.de/allgemein/google-bewertungen-zu-ralf-peter-kleinert-digital-easy/",
+        "url": "https://blog.ralf-peter-kleinert.de/allgemein/google-bewertungen-zu-ralf-peter-kleinert-digital-easy/",
+        "name": "Google-Bewertungen zu DIGITAL-easy",
+        "author": {
+          "@id": "https://knowledge.ralf-peter-kleinert.de/#ralf-peter-kleinert"
+        },
+        "inLanguage": "de"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 30,
+      "item": {
+        "@type": "BlogPosting",
+        "@id": "https://blog.ralf-peter-kleinert.de/it-sicherheit-und-computersicherheit-fuer-unternehmen-und-privatpersonen/passkeys-sind-sicher-das-ist-das-einzige-was-der-nutzer-ueberall-zu-lesen-bekommt/",
+        "url": "https://blog.ralf-peter-kleinert.de/it-sicherheit-und-computersicherheit-fuer-unternehmen-und-privatpersonen/passkeys-sind-sicher-das-ist-das-einzige-was-der-nutzer-ueberall-zu-lesen-bekommt/",
+        "name": "Wie sicher sind Passkeys?",
+        "author": {
+          "@id": "https://knowledge.ralf-peter-kleinert.de/#ralf-peter-kleinert"
+        },
+        "inLanguage": "de"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 31,
+      "item": {
+        "@type": "BlogPosting",
+        "@id": "https://blog.ralf-peter-kleinert.de/windows/windows-11-reparieren-die-wichtigsten-befehle-um-windows-probleme-zu-loesen/",
+        "url": "https://blog.ralf-peter-kleinert.de/windows/windows-11-reparieren-die-wichtigsten-befehle-um-windows-probleme-zu-loesen/",
+        "name": "Windows 11 reparieren: Wichtige Befehle",
+        "author": {
+          "@id": "https://knowledge.ralf-peter-kleinert.de/#ralf-peter-kleinert"
+        },
+        "inLanguage": "de"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 32,
+      "item": {
+        "@type": "BlogPosting",
+        "@id": "https://blog.ralf-peter-kleinert.de/datenschutz/die-doppelmoral-der-tech-und-adminscene-big-tech-gegen-hacker/",
+        "url": "https://blog.ralf-peter-kleinert.de/datenschutz/die-doppelmoral-der-tech-und-adminscene-big-tech-gegen-hacker/",
+        "name": "Big Tech und Hacker: Die Doppelmoral",
+        "author": {
+          "@id": "https://knowledge.ralf-peter-kleinert.de/#ralf-peter-kleinert"
+        },
+        "inLanguage": "de"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 33,
+      "item": {
+        "@type": "BlogPosting",
+        "@id": "https://blog.ralf-peter-kleinert.de/allgemein/knowledge-vertrauen-ist-heute-wichtiger-denn-je-computerralle/",
+        "url": "https://blog.ralf-peter-kleinert.de/allgemein/knowledge-vertrauen-ist-heute-wichtiger-denn-je-computerralle/",
+        "name": "ComputerRalle Knowledge: Vertrauen zählt",
+        "author": {
+          "@id": "https://knowledge.ralf-peter-kleinert.de/#ralf-peter-kleinert"
+        },
+        "inLanguage": "de"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 34,
+      "item": {
+        "@type": "BlogPosting",
+        "@id": "https://blog.ralf-peter-kleinert.de/anleitungen/firefox-2026-warum-der-browser-zu-den-sichersten-und-besten-gehoert/",
+        "url": "https://blog.ralf-peter-kleinert.de/anleitungen/firefox-2026-warum-der-browser-zu-den-sichersten-und-besten-gehoert/",
+        "name": "Firefox 2026: Sicherheit und Vorteile",
+        "author": {
+          "@id": "https://knowledge.ralf-peter-kleinert.de/#ralf-peter-kleinert"
+        },
+        "inLanguage": "de"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 35,
+      "item": {
+        "@type": "BlogPosting",
+        "@id": "https://blog.ralf-peter-kleinert.de/datenschutz/firefox-multi-account-containers-installieren-und-mehrere-konten-gleichzeitig-nutzen/",
+        "url": "https://blog.ralf-peter-kleinert.de/datenschutz/firefox-multi-account-containers-installieren-und-mehrere-konten-gleichzeitig-nutzen/",
+        "name": "Firefox: Mehrere Konten mit Containern nutzen",
+        "author": {
+          "@id": "https://knowledge.ralf-peter-kleinert.de/#ralf-peter-kleinert"
+        },
+        "inLanguage": "de"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 36,
+      "item": {
+        "@type": "BlogPosting",
+        "@id": "https://blog.ralf-peter-kleinert.de/allgemein/computerralle-designanpassung-relaunch/",
+        "url": "https://blog.ralf-peter-kleinert.de/allgemein/computerralle-designanpassung-relaunch/",
+        "name": "ComputerRalle: Design und Relaunch",
+        "author": {
+          "@id": "https://knowledge.ralf-peter-kleinert.de/#ralf-peter-kleinert"
+        },
+        "inLanguage": "de"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 37,
+      "item": {
+        "@type": "BlogPosting",
+        "@id": "https://blog.ralf-peter-kleinert.de/allgemein/ich-habe-schon-inhalte-erstellt-da-hat-es-chatgpt-noch-gar-nicht-gegeben/",
+        "url": "https://blog.ralf-peter-kleinert.de/allgemein/ich-habe-schon-inhalte-erstellt-da-hat-es-chatgpt-noch-gar-nicht-gegeben/",
+        "name": "Meine Inhalte gab es schon vor ChatGPT",
+        "author": {
+          "@id": "https://knowledge.ralf-peter-kleinert.de/#ralf-peter-kleinert"
+        },
+        "inLanguage": "de"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 38,
+      "item": {
+        "@type": "BlogPosting",
+        "@id": "https://blog.ralf-peter-kleinert.de/allgemein/die-4-festen-ipv4-adressen-von-github-fuer-pages/",
+        "url": "https://blog.ralf-peter-kleinert.de/allgemein/die-4-festen-ipv4-adressen-von-github-fuer-pages/",
+        "name": "Die vier IPv4-Adressen von GitHub Pages",
+        "author": {
+          "@id": "https://knowledge.ralf-peter-kleinert.de/#ralf-peter-kleinert"
+        },
+        "inLanguage": "de"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 39,
+      "item": {
+        "@type": "BlogPosting",
+        "@id": "https://blog.ralf-peter-kleinert.de/it-security/datenrettung-und-wiederherstellung-von-defekten-datentraegern/",
+        "url": "https://blog.ralf-peter-kleinert.de/it-security/datenrettung-und-wiederherstellung-von-defekten-datentraegern/",
+        "name": "Daten von defekten Datenträgern retten",
+        "author": {
+          "@id": "https://knowledge.ralf-peter-kleinert.de/#ralf-peter-kleinert"
+        },
+        "inLanguage": "de"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 40,
+      "item": {
+        "@type": "BlogPosting",
+        "@id": "https://blog.ralf-peter-kleinert.de/rechtliches/affiliate-partnerschaften-werbung-auf-ralf-peter-kleinert-de-und-youtube/",
+        "url": "https://blog.ralf-peter-kleinert.de/rechtliches/affiliate-partnerschaften-werbung-auf-ralf-peter-kleinert-de-und-youtube/",
+        "name": "Affiliate-Partnerschaften und Werbung",
+        "author": {
+          "@id": "https://knowledge.ralf-peter-kleinert.de/#ralf-peter-kleinert"
+        },
+        "inLanguage": "de"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 41,
+      "item": {
+        "@type": "BlogPosting",
+        "@id": "https://blog.ralf-peter-kleinert.de/it-security/ich-erstelle-jetzt-den-fettesten-spam-trainingsdatensatz/",
+        "url": "https://blog.ralf-peter-kleinert.de/it-security/ich-erstelle-jetzt-den-fettesten-spam-trainingsdatensatz/",
+        "name": "Mein Spam-Trainingsdatensatz",
+        "author": {
+          "@id": "https://knowledge.ralf-peter-kleinert.de/#ralf-peter-kleinert"
+        },
+        "inLanguage": "de"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 42,
+      "item": {
+        "@type": "BlogPosting",
+        "@id": "https://blog.ralf-peter-kleinert.de/computerralle-testlabor/im-test-jourist-scanfellow-ds130-ein-mobiler-dokumentenscanner-der-mich-tatsaechlich-ueberrascht-hat/",
+        "url": "https://blog.ralf-peter-kleinert.de/computerralle-testlabor/im-test-jourist-scanfellow-ds130-ein-mobiler-dokumentenscanner-der-mich-tatsaechlich-ueberrascht-hat/",
+        "name": "Scanfellow DS130 im Test",
+        "author": {
+          "@id": "https://knowledge.ralf-peter-kleinert.de/#ralf-peter-kleinert"
+        },
+        "inLanguage": "de"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 43,
+      "item": {
+        "@type": "BlogPosting",
+        "@id": "https://blog.ralf-peter-kleinert.de/anleitungen/das-grosse-dokumenten-spezial-paperless-ngx-scanfellow-ds130-und-pdfcraft-ein-komplettes-digitales-buero-unter-windows/",
+        "url": "https://blog.ralf-peter-kleinert.de/anleitungen/das-grosse-dokumenten-spezial-paperless-ngx-scanfellow-ds130-und-pdfcraft-ein-komplettes-digitales-buero-unter-windows/",
+        "name": "Digitales Büro: Paperless, Scanfellow und PDFCraft",
+        "author": {
+          "@id": "https://knowledge.ralf-peter-kleinert.de/#ralf-peter-kleinert"
+        },
+        "inLanguage": "de"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 44,
+      "item": {
+        "@type": "BlogPosting",
+        "@id": "https://blog.ralf-peter-kleinert.de/allgemein/endlich-ionos-und-nextcloud-fuer-schulen-und-meine-eigene-cloud-zu-hause/",
+        "url": "https://blog.ralf-peter-kleinert.de/allgemein/endlich-ionos-und-nextcloud-fuer-schulen-und-meine-eigene-cloud-zu-hause/",
+        "name": "IONOS, Nextcloud und meine eigene Cloud",
+        "author": {
+          "@id": "https://knowledge.ralf-peter-kleinert.de/#ralf-peter-kleinert"
+        },
+        "inLanguage": "de"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 45,
+      "item": {
+        "@type": "BlogPosting",
+        "@id": "https://blog.ralf-peter-kleinert.de/computerralles-ausruestung/m-2-auf-sata-adapter-mit-asm1166-meine-erfahrungen-beim-bau-meines-eigenen-nas/",
+        "url": "https://blog.ralf-peter-kleinert.de/computerralles-ausruestung/m-2-auf-sata-adapter-mit-asm1166-meine-erfahrungen-beim-bau-meines-eigenen-nas/",
+        "name": "M.2-SATA-Adapter ASM1166 im NAS",
+        "author": {
+          "@id": "https://knowledge.ralf-peter-kleinert.de/#ralf-peter-kleinert"
+        },
+        "inLanguage": "de"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 46,
+      "item": {
+        "@type": "BlogPosting",
+        "@id": "https://blog.ralf-peter-kleinert.de/computerralle-testlabor/sabrent-usb-3-0-sata-dockingstation-im-praxistest-richtig-gut-und-sehr-guenstig/",
+        "url": "https://blog.ralf-peter-kleinert.de/computerralle-testlabor/sabrent-usb-3-0-sata-dockingstation-im-praxistest-richtig-gut-und-sehr-guenstig/",
+        "name": "Sabrent SATA-Dockingstation im Test",
+        "author": {
+          "@id": "https://knowledge.ralf-peter-kleinert.de/#ralf-peter-kleinert"
+        },
+        "inLanguage": "de"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 47,
+      "item": {
+        "@type": "BlogPosting",
+        "@id": "https://blog.ralf-peter-kleinert.de/anleitungen/proxmox-datacenter-manager-pdm-auf-debian-installieren/",
+        "url": "https://blog.ralf-peter-kleinert.de/anleitungen/proxmox-datacenter-manager-pdm-auf-debian-installieren/",
+        "name": "Proxmox Datacenter Manager installieren",
+        "author": {
+          "@id": "https://knowledge.ralf-peter-kleinert.de/#ralf-peter-kleinert"
+        },
+        "inLanguage": "de"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 48,
+      "item": {
+        "@type": "BlogPosting",
+        "@id": "https://blog.ralf-peter-kleinert.de/paperless-ngx/paperless-ngx-postgresql-datenbank-upgrade-von-version-17-auf-version-18/",
+        "url": "https://blog.ralf-peter-kleinert.de/paperless-ngx/paperless-ngx-postgresql-datenbank-upgrade-von-version-17-auf-version-18/",
+        "name": "Paperless: PostgreSQL 17 auf 18 aktualisieren",
+        "author": {
+          "@id": "https://knowledge.ralf-peter-kleinert.de/#ralf-peter-kleinert"
+        },
+        "inLanguage": "de"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 49,
+      "item": {
+        "@type": "BlogPosting",
+        "@id": "https://blog.ralf-peter-kleinert.de/anleitungen/proxmox-zfs-was-tun-wenn-eine-ssd-ausfaellt/",
+        "url": "https://blog.ralf-peter-kleinert.de/anleitungen/proxmox-zfs-was-tun-wenn-eine-ssd-ausfaellt/",
+        "name": "Proxmox und ZFS: SSD-Ausfall beheben",
+        "author": {
+          "@id": "https://knowledge.ralf-peter-kleinert.de/#ralf-peter-kleinert"
+        },
+        "inLanguage": "de"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 50,
+      "item": {
+        "@type": "BlogPosting",
+        "@id": "https://blog.ralf-peter-kleinert.de/anleitungen/papra-dokumenten-management-system/",
+        "url": "https://blog.ralf-peter-kleinert.de/anleitungen/papra-dokumenten-management-system/",
+        "name": "Papra: Dokumentenmanagement",
+        "author": {
+          "@id": "https://knowledge.ralf-peter-kleinert.de/#ralf-peter-kleinert"
+        },
+        "inLanguage": "de"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 51,
+      "item": {
+        "@type": "BlogPosting",
+        "@id": "https://blog.ralf-peter-kleinert.de/ecodms-dokumentenmanagement-fuer-privatpersonen-und-unternehmen/e-mail-archivierung-nach-gobd/",
+        "url": "https://blog.ralf-peter-kleinert.de/ecodms-dokumentenmanagement-fuer-privatpersonen-und-unternehmen/e-mail-archivierung-nach-gobd/",
+        "name": "E-Mail-Archivierung nach GoBD",
+        "author": {
+          "@id": "https://knowledge.ralf-peter-kleinert.de/#ralf-peter-kleinert"
+        },
+        "inLanguage": "de"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 52,
+      "item": {
+        "@type": "BlogPosting",
+        "@id": "https://blog.ralf-peter-kleinert.de/youtube-tutorials/die-wichtigten-it-youtube-kanaele-in-deutschland/",
+        "url": "https://blog.ralf-peter-kleinert.de/youtube-tutorials/die-wichtigten-it-youtube-kanaele-in-deutschland/",
+        "name": "IT-YouTube-Kanäle in Deutschland",
+        "author": {
+          "@id": "https://knowledge.ralf-peter-kleinert.de/#ralf-peter-kleinert"
+        },
+        "inLanguage": "de"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 53,
+      "item": {
+        "@type": "BlogPosting",
+        "@id": "https://blog.ralf-peter-kleinert.de/anleitungen/immich-die-cloud-fotos-alternative-zum-selberhosten/",
+        "url": "https://blog.ralf-peter-kleinert.de/anleitungen/immich-die-cloud-fotos-alternative-zum-selberhosten/",
+        "name": "Immich: Die eigene Foto-Cloud",
+        "author": {
+          "@id": "https://knowledge.ralf-peter-kleinert.de/#ralf-peter-kleinert"
+        },
+        "inLanguage": "de"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 54,
+      "item": {
+        "@type": "BlogPosting",
+        "@id": "https://blog.ralf-peter-kleinert.de/anleitungen/opnsense-unter-proxmox-ip-adressen-firewall-regeln-und-wireguard-richtig-konfigurieren/",
+        "url": "https://blog.ralf-peter-kleinert.de/anleitungen/opnsense-unter-proxmox-ip-adressen-firewall-regeln-und-wireguard-richtig-konfigurieren/",
+        "name": "OPNsense auf Proxmox: Firewall und WireGuard",
+        "author": {
+          "@id": "https://knowledge.ralf-peter-kleinert.de/#ralf-peter-kleinert"
+        },
+        "inLanguage": "de"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 55,
+      "item": {
+        "@type": "BlogPosting",
+        "@id": "https://blog.ralf-peter-kleinert.de/anleitungen/paperless-mit-ssl-im-lan-auf-debian-vm-auf-proxmox/",
+        "url": "https://blog.ralf-peter-kleinert.de/anleitungen/paperless-mit-ssl-im-lan-auf-debian-vm-auf-proxmox/",
+        "name": "Paperless mit SSL im LAN",
+        "author": {
+          "@id": "https://knowledge.ralf-peter-kleinert.de/#ralf-peter-kleinert"
+        },
+        "inLanguage": "de"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 56,
+      "item": {
+        "@type": "BlogPosting",
+        "@id": "https://blog.ralf-peter-kleinert.de/paperless-ngx/paperless-ngx-unter-windows-und-linux-installieren-sichern-und-umziehen-mein-paperless-backup-programm-version-6-macht-es-moeglich/",
+        "url": "https://blog.ralf-peter-kleinert.de/paperless-ngx/paperless-ngx-unter-windows-und-linux-installieren-sichern-und-umziehen-mein-paperless-backup-programm-version-6-macht-es-moeglich/",
+        "name": "Paperless Backup 6: Installieren, sichern, umziehen",
+        "author": {
+          "@id": "https://knowledge.ralf-peter-kleinert.de/#ralf-peter-kleinert"
+        },
+        "inLanguage": "de"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 57,
+      "item": {
+        "@type": "BlogPosting",
+        "@id": "https://blog.ralf-peter-kleinert.de/server/schnelle-anleitung-sichere-ssh-schluessel-fuer-linux-server-proxmox-ve-und-proxmox-backup-server-erstellen-und-einrichten/",
+        "url": "https://blog.ralf-peter-kleinert.de/server/schnelle-anleitung-sichere-ssh-schluessel-fuer-linux-server-proxmox-ve-und-proxmox-backup-server-erstellen-und-einrichten/",
+        "name": "Sichere SSH-Schlüssel einrichten",
+        "author": {
+          "@id": "https://knowledge.ralf-peter-kleinert.de/#ralf-peter-kleinert"
+        },
+        "inLanguage": "de"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 58,
+      "item": {
+        "@type": "BlogPosting",
+        "@id": "https://blog.ralf-peter-kleinert.de/allgemein/2-jahre-pcloud-erfahrung-hat-sich-mein-lifetime-abo-wirklich-gelohnt/",
+        "url": "https://blog.ralf-peter-kleinert.de/allgemein/2-jahre-pcloud-erfahrung-hat-sich-mein-lifetime-abo-wirklich-gelohnt/",
+        "name": "Zwei Jahre pCloud: Mein Erfahrungsbericht",
+        "author": {
+          "@id": "https://knowledge.ralf-peter-kleinert.de/#ralf-peter-kleinert"
+        },
+        "inLanguage": "de"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 59,
+      "item": {
+        "@type": "BlogPosting",
+        "@id": "https://blog.ralf-peter-kleinert.de/anleitungen/paperless-auf-docker-unter-linux-docker-io-gegen-das-offizielle-docker-repository-docker-ce-austauschen/",
+        "url": "https://blog.ralf-peter-kleinert.de/anleitungen/paperless-auf-docker-unter-linux-docker-io-gegen-das-offizielle-docker-repository-docker-ce-austauschen/",
+        "name": "Paperless: Von docker.io zu Docker CE wechseln",
+        "author": {
+          "@id": "https://knowledge.ralf-peter-kleinert.de/#ralf-peter-kleinert"
+        },
+        "inLanguage": "de"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 60,
+      "item": {
+        "@type": "BlogPosting",
+        "@id": "https://blog.ralf-peter-kleinert.de/anleitungen/linux-server-managen-mit-cockpit-und-45drives/",
+        "url": "https://blog.ralf-peter-kleinert.de/anleitungen/linux-server-managen-mit-cockpit-und-45drives/",
+        "name": "Linux-Server mit Cockpit und 45Drives verwalten",
+        "author": {
+          "@id": "https://knowledge.ralf-peter-kleinert.de/#ralf-peter-kleinert"
+        },
+        "inLanguage": "de"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 61,
+      "item": {
+        "@type": "BlogPosting",
+        "@id": "https://blog.ralf-peter-kleinert.de/it-sicherheit-und-computersicherheit-fuer-unternehmen-und-privatpersonen/digital-sicherheits-schule-meine-neue-lernsoftware-fuer-digitale-sicherheit/",
+        "url": "https://blog.ralf-peter-kleinert.de/it-sicherheit-und-computersicherheit-fuer-unternehmen-und-privatpersonen/digital-sicherheits-schule-meine-neue-lernsoftware-fuer-digitale-sicherheit/",
+        "name": "Digital Sicherheits-Schule: Meine Lernsoftware",
+        "author": {
+          "@id": "https://knowledge.ralf-peter-kleinert.de/#ralf-peter-kleinert"
+        },
+        "inLanguage": "de"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 62,
+      "item": {
+        "@type": "BlogPosting",
+        "@id": "https://blog.ralf-peter-kleinert.de/proxmox-virtual-environment/kostenloser-und-umfassender-proxmox-ve-lehrgang-proxmox-lernen-verstehen-und-nutzen/",
+        "url": "https://blog.ralf-peter-kleinert.de/proxmox-virtual-environment/kostenloser-und-umfassender-proxmox-ve-lehrgang-proxmox-lernen-verstehen-und-nutzen/",
+        "name": "Kostenloser Proxmox-VE-Lehrgang",
+        "author": {
+          "@id": "https://knowledge.ralf-peter-kleinert.de/#ralf-peter-kleinert"
+        },
+        "inLanguage": "de"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 63,
+      "item": {
+        "@type": "BlogPosting",
+        "@id": "https://blog.ralf-peter-kleinert.de/windows/windows-11-sicherer-nutzen-administratorkonto-und-standardkonto-richtig-einrichten/",
+        "url": "https://blog.ralf-peter-kleinert.de/windows/windows-11-sicherer-nutzen-administratorkonto-und-standardkonto-richtig-einrichten/",
+        "name": "Windows 11: Admin- und Standardkonto einrichten",
+        "author": {
+          "@id": "https://knowledge.ralf-peter-kleinert.de/#ralf-peter-kleinert"
+        },
+        "inLanguage": "de"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 64,
+      "item": {
+        "@type": "BlogPosting",
+        "@id": "https://blog.ralf-peter-kleinert.de/proxmox-virtual-environment/virtio-iso-dateien-fuer-proxmox-ve-herunterladen/",
+        "url": "https://blog.ralf-peter-kleinert.de/proxmox-virtual-environment/virtio-iso-dateien-fuer-proxmox-ve-herunterladen/",
+        "name": "VirtIO-ISO für Proxmox herunterladen",
+        "author": {
+          "@id": "https://knowledge.ralf-peter-kleinert.de/#ralf-peter-kleinert"
+        },
+        "inLanguage": "de"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 65,
+      "item": {
+        "@type": "BlogPosting",
+        "@id": "https://blog.ralf-peter-kleinert.de/server/warum-verwende-ich-in-meinen-youtube-videos-immer-debian-linux/",
+        "url": "https://blog.ralf-peter-kleinert.de/server/warum-verwende-ich-in-meinen-youtube-videos-immer-debian-linux/",
+        "name": "Warum ich Debian Linux verwende",
+        "author": {
+          "@id": "https://knowledge.ralf-peter-kleinert.de/#ralf-peter-kleinert"
+        },
+        "inLanguage": "de"
+      }
+    }
+  ]
+}

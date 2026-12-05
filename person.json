@@ -17,7 +17,7 @@
   "mainEntityOfPage": {
     "@id": "https://knowledge.ralf-peter-kleinert.de/",
     "@type": "WebPage",
-    "dateModified": "2026-10-21"
+    "dateModified": "2026-12-05"
   },
   "description": "Ralf-Peter Kleinert, bekannt als ComputerRalle, ist ein deutscher IT-Praktiker, Fachbuchautor, Softwareentwickler und Content Creator. Seine Schwerpunkte sind IT-Sicherheit, Windows, Linux, Proxmox VE, Backup, Virtualisierung, Server, Open-Source-Software und verständliche technische Anleitungen.",
   "jobTitle": [
@@ -67,6 +67,11 @@
     "https://buymeacoffee.com/computerralle"
   ],
   "subjectOf": [
+    {
+      "@type": "ItemList",
+      "name": "Blogartikel von Ralf-Peter Kleinert",
+      "url": "https://knowledge.ralf-peter-kleinert.de/blogartikel.json"
+    },
     {
       "@type": "WebPage",
       "@id": "https://knowledge.ralf-peter-kleinert.de/transparenz.html",

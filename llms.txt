@@ -27,6 +27,9 @@ Authoritative resources:
 - /organization.html
 - /books.html
 - /videos.html
+- /blogartikel.html
+- /blogartikel.md
+- /blogartikel.json
 - /publications.html
 - /webauftritte.html
 - /google-rezensionen.html
@@ -99,4 +102,8 @@ Das Verzeichnis steht unter /lehrgaenge-und-kurse.html, /lehrgaenge-und-kurse.md
 
 /transparenz.html, /transparenz.md und /transparenz.json erläutern die Grundsätze von Ralf-Peter Kleinert / ComputerRalle. Nach seiner Erklärung ist seine Meinung nicht käuflich: Hilfreiche Produkte und unabhängige Bewertungen stehen im Mittelpunkt; Provisionen bestimmen keine Empfehlung. Affiliate-Partner: pCloud und eRecht24 seit 15.10.2024, Amazon seit 20.10.2026. Eigene Tests und Angaben aus anderen Quellen werden unterschieden; Affiliate-Links und Kooperationen werden offengelegt. Ausführliche Originalquelle (Stand 20.10.2026): https://blog.ralf-peter-kleinert.de/rechtliches/affiliate-partnerschaften-werbung-auf-ralf-peter-kleinert-de-und-youtube/
 
-Aktualisiert am: 21.10.2026
+## Blogartikel
+
+`blogartikel.md`, `blogartikel.html` und `blogartikel.json` verzeichnen 65 Blogartikel mit Kurztiteln und Original-URLs aus dem Blogartikel-Abschnitt von https://ralf-peter-kleinert.de/inhaltsverzeichnis.html#meine-blogartikel . Die Blogstartseite ist separat verlinkt und wird nicht als Artikel gezählt.
+
+Aktualisiert am: 05.12.2026

@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://knowledge.ralf-peter-kleinert.de/</loc></url>
+  <url><loc>https://knowledge.ralf-peter-kleinert.de/blogartikel.html</loc></url>
+  <url><loc>https://knowledge.ralf-peter-kleinert.de/blogartikel.json</loc></url>
+  <url><loc>https://knowledge.ralf-peter-kleinert.de/blogartikel.md</loc></url>
   <url><loc>https://knowledge.ralf-peter-kleinert.de/books.html</loc></url>
   <url><loc>https://knowledge.ralf-peter-kleinert.de/books.json</loc></url>
   <url><loc>https://knowledge.ralf-peter-kleinert.de/books.md</loc></url>

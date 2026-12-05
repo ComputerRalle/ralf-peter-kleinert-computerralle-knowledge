@@ -9,6 +9,7 @@ const indexHtml = fs.readFileSync(path.join(root, "index.html"), "utf8");
 const siteStyles = indexHtml.match(/<style>([\s\S]*?)<\/style>/i)?.[1] ?? "";
 const siteNavigation = indexHtml.match(/<nav class="main-nav"[\s\S]*?<\/nav>/i)?.[0] ?? "";
 const pageDescriptions = {
+  "blogartikel": "Blogartikel von Ralf-Peter Kleinert / ComputerRalle: Anleitungen, Tests und Erfahrungen zu IT-Sicherheit, Linux, Proxmox, Backup und Software.",
   "identity": "Ralf-Peter Kleinert, bekannt als ComputerRalle: IT-Praktiker, Fachbuchautor und Softwareentwickler. Identität, Fachgebiete und offizielle Profile.",
   "organization": "DIGITAL-easy ist die offizielle Marke von Ralf-Peter Kleinert / ComputerRalle für IT-Fachbücher, Tutorials, Software und Dienstleistungen.",
   "books": "Bücher von Ralf-Peter Kleinert zu Proxmox, IT-Sicherheit, Cloud und Computertechnik: Titel, Ausgaben, bibliografische Angaben und Bezugsquellen.",

@@ -126,4 +126,10 @@ Neue Einträge in Markdown und JSON-LD gemeinsam pflegen; Titel, Inhalte und off
 
 `transparenz.md`, `transparenz.html` und `transparenz.json` enthalten eine eigenständige Kurzfassung der Grundsätze zu Affiliate-Partnerschaften und unabhängigen Empfehlungen. Die ausführliche Erklärung bleibt im verlinkten Originalartikel. Markdown und JSON-LD manuell gemeinsam pflegen, anschließend HTML generieren. Partner, Beginn der Partnerschaften und Aussagen zur Arbeitsweise nur anhand bestätigter Angaben ändern. Keine Blog-Vollkopie und keine unbelegten Zusagen ergänzen.
 
-Aktualisiert am: 21.10.2026
+## Blogartikel
+
+`blogartikel.md`, `blogartikel.html` und `blogartikel.json` verzeichnen 65 Blogartikel mit Kurztiteln und Original-URLs aus dem Blogartikel-Abschnitt von https://ralf-peter-kleinert.de/inhaltsverzeichnis.html#meine-blogartikel . Die Blogstartseite ist separat verlinkt und wird nicht als Artikel gezählt.
+
+Neue Artikel in Markdown und JSON-LD gemeinsam ergänzen, `numberOfItems` und Listenpositionen abgleichen und anschließend `node generate-html.mjs` ausführen. Kurztitel der Quelle erhalten; keine unbelegten Veröffentlichungsdaten ergänzen. Volltexte bleiben im Blog.
+
+Aktualisiert am: 05.12.2026
