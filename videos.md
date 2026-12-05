@@ -7,7 +7,7 @@
 Dieses Verzeichnis enthält die öffentlichen Videos und Shorts des offiziellen YouTube-Kanals ComputerRalle. Die maschinenlesbaren Daten stehen in [`videos.json`](https://knowledge.ralf-peter-kleinert.de/videos.json).
 
 - YouTube-Kanal: https://www.youtube.com/@ComputerRalle
-- Veröffentlichungen: 139
+- Veröffentlichungen: 147
 
 <!-- /////////////////////////////////////////////////////// -->
 <!-- Videos -->
@@ -5505,4 +5505,607 @@ Kommentars einfügen und alle Platzhalter durch echte Angaben ersetzen.
 > 
 > Dieses Video enthält Affiliate-Links und ist daher als Werbung gekennzeichnet. Für Sie entstehen keine Mehrkosten.
 
-Aktualisiert am: 21.10.2026
+<a id="video-qbyy8UgT82w"></a>
+
+## Laptop Reparatur: Medion Erazer BIOS-Batterie wechseln
+
+- Typ: YouTube Video
+- Upload-Datum: 2026-10-24
+- Dauer: PT16M30S
+- YouTube: https://www.youtube.com/watch?v=qbyy8UgT82w
+
+### Beschreibung
+
+> Ich wechsel die BIOS Batterie von eiem Kundenlaptop.
+> 
+> ******* Werbung / Affiliate *******
+> 
+> Die folgenden Links sind Werbe- bzw. Affiliate-Links. Wenn Sie über diese Links etwas kaufen, erhalte ich bei qualifizierten Verkäufen möglicherweise eine Provision. Für Sie entstehen dadurch keine zusätzlichen Kosten. Links:
+> 
+> Druckluftspray aus dem Video:
+> Affiliate-Link: https://link.amazon/B05Oq8WYu
+> 
+> CMOS Batterien (Verpolt) 
+> Affiliate-Link: https://link.amazon/B0hf6VedA
+> 
+> ******* Werbung / Affiliate Ende *******
+> 
+> ###########################################
+> 
+> 📚 Anleitungen & Tutorials
+> 🌐 Website: https://ralf-peter-kleinert.de/
+> 📝 Technikblog: https://blog.ralf-peter-kleinert.de/
+> 
+> 📥 Kostenlose Downloads
+> Software, Anleitungen und weitere Materialien:
+> https://downloads.ralf-peter-kleinert.de/
+> 
+> 📬 Newsletter abonnieren
+> Keine neuen Beiträge und Informationen verpassen:
+> https://ralf-peter-kleinert.de/newsletter.html
+> 
+> ⚖️ RECHTLICHE INFORMATIONEN
+> 
+> 📋 Impressum
+> https://blog.ralf-peter-kleinert.de/impressum
+> 
+> 🤝 Affiliate-Partnerschaften & Werbung
+> Informationen zu Werbung und Affiliate-Links:
+> https://blog.ralf-peter-kleinert.de/rechtliches/affiliate-partnerschaften-werbung-auf-ralf-peter-kleinert-de-und-youtube/
+
+<a id="video-Eaa9-UuGEII"></a>
+
+## pCloud Erfahrungen nach 2 Jahren Dauereinsatz  - Lohnt sich die pCloud? - Ich habe die Antwort
+
+- Typ: YouTube Video
+- Upload-Datum: 2026-10-26
+- Dauer: PT15M2S
+- YouTube: https://www.youtube.com/watch?v=Eaa9-UuGEII
+
+### Beschreibung
+
+> 2 Jahre pCloud – meine Erfahrung und mein Fazit!
+> 
+> Seit über zwei Jahren nutze ich pCloud für meine Datensicherung, verschlüsselte Backups und die Synchronisation zwischen meinen Computern und Servern. Funktioniert perfekt!
+> 
+> Umfassender Artikel zum pCloud Langzeittest:
+> https://blog.ralf-peter-kleinert.de/allgemein/2-jahre-pcloud-erfahrung-hat-sich-mein-lifetime-abo-wirklich-gelohnt/
+> 
+> ******* Werbung / Affiliate *******
+> 
+> Der folgende Link ist ein Werbe- bzw. Affiliate-Link. Wenn Sie über diesen Link etwas kaufen, erhalte ich bei einem qualifizierten Verkauf möglicherweise eine Provision. Für Sie entstehen dadurch keine zusätzlichen Kosten.
+> 
+> pCloud Abo Liftime kaufen:
+> https://partner.pcloud.com/r/130033
+> 
+> ******* Werbung / Affiliate Ende *******
+> 
+> In diesem Video zeige ich, wie ich pCloud einsetze, was mich der Cloudspeicher gekostet hat, wie zuverlässig der Dienst bisher funktioniert und warum sich mein Lifetime-Abo für mich längst bezahlt gemacht hat. Das ist mein pCloud Erfahrungsbericht nach 2 Jahren.
+> 
+> Hat sich pCloud wirklich gelohnt? Nach zwei Jahren ziehe ich Bilanz – ehrlich, praxisnah und aus eigener Erfahrung!
+> 
+> ###########################################
+> 
+> 📚 Anleitungen & Tutorials
+> 🌐 Website: https://ralf-peter-kleinert.de/
+> 📝 Technikblog: https://blog.ralf-peter-kleinert.de/
+> 
+> 📥 Kostenlose Downloads
+> Software, Anleitungen und weitere Materialien:
+> https://downloads.ralf-peter-kleinert.de/
+> 
+> 📬 Newsletter abonnieren
+> Keine neuen Beiträge und Informationen verpassen:
+> https://ralf-peter-kleinert.de/newsletter.html
+> 
+> ⚖️ RECHTLICHE INFORMATIONEN
+> 
+> 📋 Impressum
+> https://blog.ralf-peter-kleinert.de/impressum
+> 
+> 🤝 Affiliate-Partnerschaften & Werbung
+> Informationen zu Werbung und Affiliate-Links:
+> https://blog.ralf-peter-kleinert.de/rechtliches/affiliate-partnerschaften-werbung-auf-ralf-peter-kleinert-de-und-youtube/
+> 
+> #ComputerRalle #pCloud #Cloudspeicher #Backup #Datensicherung #Cryptomator #Lifetime
+
+<a id="video-5g_gv0f9d-0"></a>
+
+## Das! Dokumenten Video: Paperless & PdfCraft & ScanFellow DS130, das perfekte digitale Büro
+
+- Typ: YouTube Video
+- Upload-Datum: 2026-11-07
+- Dauer: PT38M33S
+- YouTube: https://www.youtube.com/watch?v=5g_gv0f9d-0
+
+### Beschreibung
+
+> Dokumente endlich übersichtlich verwalten, scannen und bearbeiten!
+> 
+> 📥Downloads zum Video
+> 
+> Paperless Backup Programm
+> https://downloads.ralf-peter-kleinert.de/download/paperless-backup-program
+> 
+> ArtCraft und PdfCraft
+> https://getartcraft.com/apps
+> 
+> JOURIST Scanner DS130 Testen
+> https://scanner.expert/
+> 
+> ******* Werbung / Affiliate *******
+> 
+> Der folgende Link ist ein Werbe- bzw. Affiliate-Link. Wenn Sie über diesen Link etwas kaufen, erhalte ich bei einem qualifizierten Verkauf möglicherweise eine Provision. Für Sie entstehen dadurch keine zusätzlichen Kosten.
+> 
+> JOURIST ScanFellow DS130
+> Affiliate-Link: https://link.amazon/B0gSfz4Hl
+> 
+> ******* Werbung / Affiliate Ende *******
+> 
+> ###########################################
+> 
+> 🌐Amazon Shop: 
+> https://www.amazon.de/shop/computerralle
+> 
+> 📚 Anleitungen & Tutorials
+> 🌐 Website: https://ralf-peter-kleinert.de/
+> 📝 Technikblog: https://blog.ralf-peter-kleinert.de/
+> 
+> 📥 Kostenlose Downloads
+> Software, Anleitungen und weitere Materialien:
+> https://downloads.ralf-peter-kleinert.de/
+> 
+> 📬 Newsletter abonnieren
+> Keine neuen Beiträge und Informationen verpassen:
+> https://ralf-peter-kleinert.de/newsletter.html
+> 
+> ⚖️ RECHTLICHE INFORMATIONEN
+> 
+> 📋 Impressum
+> https://blog.ralf-peter-kleinert.de/impressum
+> 
+> 🤝 Affiliate-Partnerschaften & Werbung
+> Informationen zu Werbung und Affiliate-Links:
+> https://blog.ralf-peter-kleinert.de/rechtliches/affiliate-partnerschaften-werbung-auf-ralf-peter-kleinert-de-und-youtube/
+> 
+> 00:00 Thema
+> 00:29 Begrüßung und Einleitung
+> 01:12 Vorgehen im Video
+> 04:47 Paperless installieren mit dem Paperless Backup Programm - und Einführung
+> 18:50 Scanner JOURIST ScanFellow DS130 Vorstellung - perfekt für Paperless-ngx
+> 28:10 ArtCraft und PdfCraft die kostenlose alternative zu Adobe Acrobat Pro - Installation und Einführung
+
+<a id="video-oBY9wXjLcSQ"></a>
+
+## Ein Scanner für unterwegs – praktisch, aber nicht perfekt! Was taugt der mobile Scanner von JOURIST?
+
+- Typ: YouTube Video
+- Upload-Datum: 2026-11-09
+- Dauer: PT33M52S
+- YouTube: https://www.youtube.com/watch?v=oBY9wXjLcSQ
+
+### Beschreibung
+
+> Testbericht auch mit Nachteilen: https://blog.ralf-peter-kleinert.de/computerralle-testlabor/im-test-jourist-scanfellow-ds130-ein-mobiler-dokumentenscanner-der-mich-tatsaechlich-ueberrascht-hat/#Mein_Fazit_zum_JOURIST_ScanFellow_DS130
+> 
+> JOURIST ScanFellow DS130 im Test – Mobiler Dokumentenscanner mit OCR
+> 
+> Wie gut ist der Jurist Scanfellow DS130?
+> 
+> Ein Dokument in ungefähr einer Sekunde einscannen, automatisch erkennen lassen und anschließend als durchsuchbares PDF speichern? Genau das verspricht der JOURIST ScanFellow DS130. Ich habe mir diesen kleinen, zusammenklappbaren Dokumentenscanner über mehrere Tage genauer angesehen und natürlich auch seine Schwächen gefunden.
+> 
+> ******* Werbung / Affiliate *******
+> 
+> Der folgende Link ist ein Werbe- bzw. Affiliate-Link. Wenn Sie über diesen Link etwas kaufen, erhalte ich bei einem qualifizierten Verkauf möglicherweise eine Provision. Für Sie entstehen dadurch keine zusätzlichen Kosten.
+> 
+> JOURIST ScanFellow DS130:
+> Affiliate-Link: https://link.amazon/B0gSfz4Hl
+> 
+> CMOS Batterien (Verpolt) 
+> Affiliate-Link: https://link.amazon/B0hf6VedA
+> 
+> ******* Werbung / Affiliate Ende *******
+> 
+> Denn ganz ohne Nachteile geht es auch hier nicht:
+> 
+> ❌ Die automatische Dokumentenerkennung funktioniert nicht immer zuverlässig. Gelegentlich muss man den Scan manuell auslösen.
+> 
+> ❌ Glänzende Oberflächen können deutliche Lichtreflexionen verursachen. Auch farbiges Umgebungslicht kann im Scan sichtbar werden, da der Scanner offen arbeitet und keinen geschlossenen Deckel wie ein Flachbettscanner besitzt.
+> 
+> ❌ Zerknitterte Dokumente und Kassenbons werden zwar gut lesbar eingescannt, allerdings bleiben Falten und Knicke im Ergebnis sichtbar. Ein Flachbettscanner kann solche Vorlagen durch den Anpressdruck auf die Glasscheibe optisch gleichmäßiger erfassen.
+> 
+> ❌ Bei dunklen Vorlagen hat die automatische Dokumentenerkennung manchmal Schwierigkeiten, die Ränder zu erkennen. Mit der manuellen Erkennung lässt sich das umgehen.
+> 
+> ❌ Für den Betrieb benötigt man einen PC oder Laptop. Eine direkte Verwendung mit Smartphone oder Tablet ist derzeit nicht vorgesehen. Das wäre für die Zukunft noch eine schöne Ergänzung.
+> 
+> Aber jetzt kommt das Entscheidende: Der Scanner macht seine eigentliche Arbeit wirklich gut!
+> 
+> Die Scanqualität hat mich positiv überrascht. Normale Dokumente werden gestochen scharf und gut lesbar erfasst. Die mitgelieferte ScanFellow-App bietet eine automatische Dokumentenerkennung, OCR-Texterkennung in 30 Sprachen und den Export als PDF beziehungsweise durchsuchbares PDF.
+> 
+> Besonders interessant finde ich, dass die Verarbeitung laut Hersteller vollständig lokal erfolgt und keine Cloud benötigt wird.
+> 
+> Auch mehrere Dokumente lassen sich gleichzeitig erfassen und getrennt speichern. Das ist beispielsweise für Quittungen und Kassenbons eine praktische Geschichte.
+> 
+> Und natürlich eignet sich der Scanner auch für die Digitalisierung von Dokumenten, die später in Paperless-ngx, ecoDMS oder einem anderen Dokumentenmanagementsystem landen sollen.
+> 
+> Warum ich den Scanner überhaupt teste?
+> 
+> Aufgrund meiner aktuellen gesundheitlichen Situation bin ich häufiger im Krankenhaus und bekomme regelmäßig Arztbriefe und andere Unterlagen, die ich digitalisieren möchte. Bisher habe ich dafür häufig mein Smartphone verwendet.
+> 
+> Da kam mir das Angebot von JOURIST, den ScanFellow DS130 auszuprobieren, gerade recht.
+> 
+> In diesem Video packe ich den Scanner aus, zeige euch die Einrichtung unter Windows und teste ihn mit ganz unterschiedlichen Vorlagen. Von normalen Dokumenten über zerknitterte Blätter bis hin zu Büchern und glänzenden Oberflächen.
+> 
+> Und ich zeige euch natürlich auch, was funktioniert und wo es Probleme gibt.
+> 
+> Mein Fazit: Der JOURIST ScanFellow DS130 ist kein perfekter Scanner und soll auch keinen großen Einzugsscanner ersetzen. Aber für einzelne Dokumente, Quittungen, Arztbriefe und den mobilen Einsatz mit einem Laptop ist das Ding wirklich praktisch.
+> 
+> Ich werde ihn auf jeden Fall weiterverwenden!
+> 
+> ###########################################
+> 
+> 📚 Anleitungen & Tutorials
+> 🌐 Website: https://ralf-peter-kleinert.de/
+> 📝 Technikblog: https://blog.ralf-peter-kleinert.de/
+> 
+> 📥 Kostenlose Downloads
+> Software, Anleitungen und weitere Materialien:
+> https://downloads.ralf-peter-kleinert.de/
+> 
+> 📬 Newsletter abonnieren
+> Keine neuen Beiträge und Informationen verpassen:
+> https://ralf-peter-kleinert.de/newsletter.html
+> 
+> ⚖️ RECHTLICHE INFORMATIONEN
+> 
+> 📋 Impressum
+> https://blog.ralf-peter-kleinert.de/impressum
+> 
+> 🤝 Affiliate-Partnerschaften & Werbung
+> Informationen zu Werbung und Affiliate-Links:
+> https://blog.ralf-peter-kleinert.de/rechtliches/affiliate-partnerschaften-werbung-auf-ralf-peter-kleinert-de-und-youtube/
+
+<a id="video-wWzSrEk08YI"></a>
+
+## Paperless-ngx installieren - 2.0! Mit dem Paperless Backup Programm jetzt auf Linux installieren
+
+- Typ: YouTube Video
+- Upload-Datum: 2026-11-17
+- Dauer: PT26M55S
+- YouTube: https://www.youtube.com/watch?v=wWzSrEk08YI
+
+### Beschreibung
+
+> 🚀 Paperless-ngx installieren, sichern und zwischen Windows und Linux umziehen – ganz ohne Docker-Befehle! 
+> Kostenloser Download Paperless Backup Programm:
+> https://downloads.ralf-peter-kleinert.de/download/paperless-backup-program
+> 
+> Paperless installieren - Docker installieren auf Debian 13 - jetzt mit dem neuen Paperless Backup Programm ohne Linux und Docker Befehle - einfach per Knopfdruck Paperless installieren! Das gab es noch nie!
+> 
+> In diesem Video zeige ich Ihnen die vollständige Installation von Paperless-ngx einmal lokal in Docker Desktop und einmal als Servervariante in Debian 13. Die leistungsstarke Dokumentenverwaltung für digitale Belege, PDFs und Unterlagen. Damit Ihre Installation jederzeit gesichert, wiederhergestellt und problemlos auf ein anderes System übertragen werden kann, vferwenden wir das neue Paperlesss Backup Programm in der Version 6!
+> 
+> Mein kostenloses Paperless Backup Programm Version 6 kann jetzt deutlich mehr! Paperless-ngx lässt sich nicht nur unter Windows mit Docker Desktop installieren, sondern auch vollautomatisch auf einem entfernten Linux-Server über SSH.
+> 
+> Und das Beste: Die Backups sind zwischen Windows und Linux kompatibel! Ihr könnt eure komplette Paperless-Installation inklusive Dokumenten und Datenbank problemlos von Docker Desktop auf einen Linux-Server umziehen – und natürlich auch wieder zurück.
+> 
+> Das zeige ich euch in diesem Video:
+> 
+> ✅ Paperless-ngx unter Windows mit Docker Desktop installieren
+> ✅ Paperless-ngx automatisch auf einem Debian-Server installieren
+> ✅ SSH-Verbindung mit Passwort oder SSH-Schlüssel einrichten
+> ✅ Paperless-Versionen direkt über das Programm aktualisieren
+> ✅ Backups zwischen Windows und Linux übertragen
+> ✅ Vollständige Paperless-Backups wiederherstellen
+> ✅ Server-Backups auf den eigenen PC herunterladen
+> ✅ Dokumente über eine automatisch eingerichtete Netzwerkfreigabe importieren
+> 
+> Ich zeige euch das Ganze direkt an einer frischen Debian-VM auf meinem Proxmox-Server. Von der Installation über das Update bis zur erfolgreichen Wiederherstellung von 329 Dokumenten aus einem Windows-Backup.
+> 
+> Keine komplizierten Docker-Befehle, kein Herumärgern mit Docker Compose – vieles erledigt das Programm für euch!
+> 
+> Ein weiteres Paperless Video von mir:
+> https://www.youtube.com/watch?v=rCV_zYbN1So
+> 
+> 00:00 Thema
+> 00:29 Begrüßung und Einleitung, Erklärung zum Paperless Backup Programm v6
+> 03:36 Noch ein paar Infos zum Paperless Backup Programm
+> 04:30 Newsletter Werbung
+> 05:01 Installation von Paperless-ngx in Docker Desktop auf Windows
+> 07:07 Die neue Oberfläche vom Paperless Backup Programm
+> 07:23 Einstellungen: Lokale Installation und Externe Installation - Einführung in die Servereinstellungen
+> 08:30 Server für Paperless Instrallation vorbereiten auf Debian 13, ssh, IP, root-Login
+> 10:58 Serverdaten ins Paperless Backup Programm eintragen
+> 11:51 SSH-Fingerprint / SSH-Fingerabdruck der neuen Paperless Maschine prüfen und speichern
+> 13:17 Paperless auf dem externen Linux Server installieren, mit Docker, Paperless und Samba - vollautomatisch!
+> 16:38 Paperless nach der Serverinstallation im Browser aufrufen
+> 17:59 Paperless auf dem Server mit dem Paperless Backup Programm updaten
+> 19:43 Backup einer Paperless Windows Docker Desktop Installation zum Server senden und Wiederherstellen
+> 23:21 Paperless Backup auf dem Server anstoßen
+> 25:16 Wichtige Infos zur Entwicklung des Programmes, zur Speicherkapazität vom Paperless Server und Startprobleme bei vollaufenden Festplatten !!!
+> 
+> ###########################################
+> 
+> 📚 Anleitungen & Tutorials
+> 🌐 Website: https://ralf-peter-kleinert.de/
+> 📝 Technikblog: https://blog.ralf-peter-kleinert.de/
+> 
+> 📥 Kostenlose Downloads
+> Software, Anleitungen und weitere Materialien:
+> https://downloads.ralf-peter-kleinert.de/
+> 
+> 📬 Newsletter abonnieren
+> Keine neuen Beiträge und Informationen verpassen:
+> https://ralf-peter-kleinert.de/newsletter.html
+> 
+> ⚖️ RECHTLICHE INFORMATIONEN
+> 
+> 📋 Impressum
+> https://blog.ralf-peter-kleinert.de/impressum
+> 
+> Haftungsausschluss:
+> https://ralf-peter-kleinert.de/hinweise-haftungsausschluss.html#haftungsausschluss-youtube-videos-ralf-peter-kleinert
+> 
+> Euer #ComputerRalle
+> 
+> #paperless #docker #dms #buero
+
+<a id="video-X6kzThM3k40"></a>
+
+## SOFORT SSH-Keys nutzen! Linux-Server kinderleicht absichern – auch gegen KI-Angriffe
+
+- Typ: YouTube Video
+- Upload-Datum: 2026-11-20
+- Dauer: PT22M47S
+- YouTube: https://www.youtube.com/watch?v=X6kzThM3k40
+
+### Beschreibung
+
+> 🔐 SSH-Schlüssel unter Windows erstellen und Linux-Server sicher administrieren – Schritt für Schritt! 📖 Artikel zum Video mit allen Befehlen zum Kopieren: https://blog.ralf-peter-kleinert.de/server/schnelle-anleitung-sichere-ssh-schluessel-fuer-linux-server-proxmox-ve-und-proxmox-backup-server-erstellen-und-einrichten/
+> 
+> Wer Linux-Server, Proxmox VE, Proxmox Backup Server oder virtuelle Maschinen über SSH verwaltet, sollte sich unbedingt mit SSH-Schlüsseln beschäftigen. Denn die klassische Anmeldung mit Benutzername und Passwort ist nicht unbedingt die sicherste Lösung.
+> 
+> 00:00 Thema
+> 00:10 Einleitung – Blogartikel: SSH-Schlüssel und die benötigten Befehle
+> 02:09 Erster Befehl in PowerShell: .ssh Ordner erstellen, wenn nicht vorhanden
+> 02:40 Wozu SSH-Keys benötigt werden
+> 03:33 Vorbereitung und Erstellung SSH-Schlüssel Server 1 - Webserver
+> 05:30 Nächster Befehl vom Blog: ed25519 SSH-Key in PowerShell erzeugen
+> 10:20 Den erstellten SSH-Key auf den Server übertragen (Befehl)
+> 12:43 Den übertragenen SSH-Schlüssel testen (Befehl)
+> 14:37 SSH Config anpassen und Passwortlogin für root aud SSH deaktivieren
+> 15:59 SSH-Private-Key für PuTTY und KiTTY in .ppk-Datei wandeln mit PuTTYgen
+> 17:23 root Login mit KiTTY und SSH-Key auf den Server
+> 19:51 Extrem Wichtige Infos zum Sichern der SSH-Schlüssel! - Zugriffsverlustgefahr
+> 
+> In diesem Video zeige ich euch ganz praktisch, wie ihr unter Windows mit der PowerShell sichere SSH-Schlüssel erstellt, diese auf eure Linux-Server übertragt und anschließend die Anmeldung per Passwort deaktiviert.
+> 
+> Und zwar nicht nur theoretisch! Ich habe mehrere Debian-Server auf meinem Proxmox-System vorbereitet und führe die komplette Einrichtung direkt an den laufenden Maschinen vor.
+> 
+> Das erwartet euch in diesem Video:
+> 
+> ✅ SSH-Schlüssel unter Windows mit der PowerShell erstellen
+> ✅ Sichere ED25519-Schlüssel mit zusätzlicher Passphrase erzeugen
+> ✅ SSH-Schlüssel sinnvoll benennen und verschiedenen Servern zuordnen
+> ✅ Öffentliche SSH-Schlüssel auf Linux-Server übertragen
+> ✅ SSH-Anmeldung mit dem privaten Schlüssel testen
+> ✅ SSH-Server unter Debian richtig konfigurieren
+> ✅ Passwortanmeldung deaktivieren und ausschließlich SSH-Schlüssel zulassen
+> ✅ SSH-Schlüssel mit PuTTYgen in das PPK-Format umwandeln
+> ✅ PuTTY und KiTTY für die Anmeldung mit SSH-Schlüsseln einrichten
+> ✅ SSH-Schlüssel und Passphrasen sicher aufbewahren
+> ✅ Verhindern, dass ihr euch versehentlich von eurem eigenen Server aussperrt
+> 
+> Für welche Systeme eignet sich diese Anleitung?
+> 
+> Die gezeigte Vorgehensweise funktioniert unter anderem mit Debian, Ubuntu, Proxmox VE, Proxmox Backup Server und vielen weiteren Linux-Systemen mit OpenSSH.
+> 
+> Ob ihr einen eigenen Webserver, einen Datenbankserver, Nextcloud, Paperless-ngx oder andere Dienste betreibt: Wer seine Server über SSH administriert, sollte sich mit dieser Form der Anmeldung beschäftigen.
+> 
+> Warum überhaupt SSH-Schlüssel?
+> 
+> Ein SSH-Dienst, der über das Internet erreichbar ist, wird früher oder später von automatisierten Portscannern entdeckt. Ein anderer SSH-Port allein ist deshalb kein wirklicher Schutz.
+> 
+> Mit einer korrekt eingerichteten SSH-Schlüsselauthentifizierung und deaktivierter Passwortanmeldung lässt sich das Risiko erfolgreicher Passwortangriffe erheblich reduzieren.
+> 
+> WICHTIG: Bitte nicht einfach die Passwortanmeldung abschalten!
+> 
+> Zuerst muss der öffentliche SSH-Schlüssel auf dem Server eingerichtet werden. Anschließend wird getestet, ob die Anmeldung mit dem privaten Schlüssel tatsächlich funktioniert.
+> 
+> Erst danach sollte die Passwortanmeldung deaktiviert werden. Eine bestehende SSH-Verbindung bleibt während der Umstellung geöffnet, damit ihr euch bei Problemen nicht versehentlich aussperrt.
+> 
+> Ebenso wichtig ist die sichere Aufbewahrung eurer privaten Schlüssel. Wer seinen Schlüssel verliert und keine andere Zugangsmöglichkeit besitzt, kann unter Umständen den Zugriff auf seinen Server verlieren.
+> 
+> Alle Befehle findet ihr in meinem Blogartikel!
+> 
+> Ich habe dazu eine ausführliche Anleitung geschrieben. Dort findet ihr eine Blitzanleitung für alle, die schnell zum Ziel kommen möchten, eine Schnellanleitung mit zusätzlichen Erläuterungen und ausführliche Erklärungen zu den einzelnen Befehlen.
+> 
+> Ihr müsst die teilweise recht langen PowerShell-Befehle also nicht mühsam aus dem Video abtippen. Einfach im Artikel kopieren, an eure Server anpassen und Schritt für Schritt abarbeiten.
+> 
+> Auf meinem Kanal ComputerRalle geht es um Linux, Windows, Proxmox, Serveradministration, Netzwerke, Datensicherung, Software und viele weitere Themen aus der IT-Praxis.
+> 
+> Ich versuche auch komplizierte technische Zusammenhänge so zu erklären, dass nicht nur erfahrene Administratoren etwas damit anfangen können.
+> 
+> Euer #ComputerRalle
+> 
+> #SSH #SSHKeys #Linux #Debian #Proxmox #PowerShell #OpenSSH #PuTTY #KiTTY #ITSecurity
+
+<a id="video-OokeD0LlQeE"></a>
+
+## OPNsense Tutorial: unter Proxmox installieren und einrichten – Firewall, WireGuard VPN und DynDNS
+
+- Typ: YouTube Video
+- Upload-Datum: 2026-11-30
+- Dauer: PT56M11S
+- YouTube: https://www.youtube.com/watch?v=OokeD0LlQeE
+
+### Beschreibung
+
+> Schritt für Schritt: Wie Sie eine OPNsense-Firewall unter Proxmox VE installieren, einrichten und in Betrieb nehmen.
+> Wichtige Hinweise zum Lehrvideo / Korrekturen und Empfehlungen:
+> 
+> Nicht jede im Video verwendete Einstellung ist als allgemeingültige Empfehlung für den produktiven Betrieb zu verstehen. IP-Adressbereiche, Firewall-Regeln, Verschlüsselung, Hardware-Ressourcen und weitere Einstellungen sollten an die eigene IT-Infrastruktur und deren Sicherheitsanforderungen angepasst werden.
+> 
+> Auf meinem Blog finden Sie einen begleitenden Artikel zu diesem Video. Dort erläutere ich wichtige technische Details, präzisiere einzelne Aussagen und zeige Ihnen alternative Einstellungen sowie Empfehlungen zur weiteren Absicherung Ihrer OPNsense-Firewall.
+> 
+> https://blog.ralf-peter-kleinert.de/anleitungen/opnsense-unter-proxmox-ip-adressen-firewall-regeln-und-wireguard-richtig-konfigurieren/
+> 
+> #########################################
+> 
+> 00:00 Thema: OPNsense als VM Installieren
+> 00:11 OPNsense auf Google suchen und in PVE-Storage downloaden
+> 02:11 Neue VM anlegen, einrichten und OPNsense installation vorbereiten
+> 09:30 OPNsense VM starten und OPNsense installieren, LAN und WAN einrichten, IPs einrichten
+> 17:10 OPNsense über Browser-GUI aufrufen (pfctl -d) und mit Wizzard einrichten
+> 21:50 Firewallregel für Zugriff auf die OPNsense selbst erstellen
+> 24:50 Zugriff auf OPNsense nur durch festgelegte IP-Adresse erlauben
+> 26:40 OPNsense Updates installieren - System, Firmware, Status
+> 28:10 Einstellungen, Allgemein, Design der OPNsense anpassen
+> 29:20 Einführung in die VPN-Einstellungen der OPNsense - Wireguard
+> 29:42 DynDNS NoIP im Telekom Speedport Smart 4 einrichten (DynDNS NoIP im Router einrichten)
+> 35:00 Backup der OPNsense VM machen - wichtig! - VM Options, Start at boot usw
+> 40:53 VPN WireGuard Tunnel erstellen und einrichten - Instanzen, Schnittstellen, Gegenstellen, WireGuard Windows App einrichten
+> 46:20 Firewall-Regel für den WireGuard-Tunnel anlegen - Wichtig - und Neustart!
+> 47:45 Überblick und bisherige Tätigkeiten an der OPNsense nochmal durchgehen, um Fehlerquellen zu minimieren, Tunnel endlich aktivieren
+> 51:04 Nach der komplizierten Einrichtung: Neues Backup der OPNsense machen!
+> 51:50 Dashboard-Ansicht der OPNsense anpassen, WireGuard-Ansicht einfügen
+> 52:41 Der OPNsense VM nicht benötigte Leistung entziehen, PVE-Firewall auf OPNsense aktivieren, Backup
+> 
+> 
+> Wir erstellen ein separates virtuelles Netzwerk, hinter dem später beispielsweise Nextcloud, Paperless-ngx, Immich und andere Serveranwendungen betrieben werden können. Mithilfe von WireGuard und dynamischem DNS schaffen wir außerdem die Grundlage für einen verschlüsselten Fernzugriff auf unsere Infrastruktur.
+> 
+> Folgende Themen werden in diesem Video behandelt:
+> 
+>     • OPNsense herunterladen und unter Proxmox installieren
+>     • Virtuelle Hardware konfigurieren
+>     • Linux-Bridges erstellen und Netzwerke voneinander trennen
+>     • WAN- und LAN-Schnittstellen konfigurieren
+>     • Statische IP-Adressen vergeben
+>     • OPNsense-Firewall-Regeln erstellen
+>     • Administrativen Zugriff auf einzelne IP-Adressen beschränken
+>     • OPNsense aktualisieren
+>     • Dynamisches DNS mit No-IP einrichten
+>     • Portweiterleitung am Router konfigurieren
+>     • WireGuard-Instanzen und Gegenstellen einrichten
+>     • WireGuard unter Windows konfigurieren
+>     • Proxmox-Firewall zusätzlich einsetzen
+>     • Hardware-Ressourcen nachträglich optimieren
+>     • Verschiedene Konfigurationsstände durch Backups sichern
+> 
+> Mitmachen und ausprobieren
+> 
+> Dieses Video ist ausdrücklich als Lehrvideo gedacht. Wenn Sie den Umgang mit OPNsense erlernen möchten, können Sie die gezeigten Schritte in einer eigenen Testumgebung nachvollziehen.
+> 
+> Mein Ansatz besteht darin, zunächst ein funktionsfähiges System aufzubauen, dessen Funktionsweise zu verstehen und anschließend die einzelnen Einstellungen zu optimieren und weiter abzusichern.
+> 
+> Gerade durch das praktische Ausprobieren, das Verändern von Einstellungen und die anschließende Überprüfung der Ergebnisse lernt man, wie die einzelnen Komponenten einer solchen Infrastruktur zusammenspielen.
+> 
+> ###########################################
+> 
+> 📥 Kostenlose Downloads
+> Software, Anleitungen und weitere Materialien:
+> https://downloads.ralf-peter-kleinert.de/
+> 
+> 📬 Newsletter abonnieren
+> Keine neuen Beiträge und Informationen verpassen:
+> https://ralf-peter-kleinert.de/newsletter.html
+> 
+> ⚖️ RECHTLICHE INFORMATIONEN
+> 
+> 📋 Impressum
+> https://blog.ralf-peter-kleinert.de/impressum
+> 
+> #ComputerRalle #OPNsense #Firewall
+
+<a id="video-eyjvpZANV2o"></a>
+
+## Proxmox VE: Debian 13 als Rohling installieren und wiederverwendbares Template erstellen
+
+- Typ: YouTube Video
+- Upload-Datum: 2026-12-04
+- Dauer: PT31M14S
+- YouTube: https://www.youtube.com/watch?v=eyjvpZANV2o
+
+### Beschreibung
+
+> In diesem Video zeige ich Ihnen Schritt für Schritt, wie Sie unter Proxmox VE eine minimale Debian-13-Grundinstallation erstellen und daraus ein wiederverwendbares Template (Debian-Rohling) erzeugen und dann dieses Template Klonen. (Full Clone)
+> 
+> 📖 Ausführlicher Blogbeitrag zum Video
+> 
+> Auf meinem Blog finden Sie die vollständige Schritt-für-Schritt-Anleitung mit allen wichtigen Konsolenbefehlen, Konfigurationsdateien, Erklärungen und ergänzenden Sicherheitshinweisen:
+> https://blog.ralf-peter-kleinert.de/server/warum-verwende-ich-in-meinen-youtube-videos-immer-debian-linux/#Anleitung_zum_YouTube_Video_Debian_Rohling_und_Template
+> 
+> 📖 Blogartikel SSH-Schlüssel für Linux Server erzeugen:
+> https://blog.ralf-peter-kleinert.de/server/schnelle-anleitung-sichere-ssh-schluessel-fuer-linux-server-proxmox-ve-und-proxmox-backup-server-erstellen-und-einrichten/
+> 
+> Wer regelmäßig Linux-Server für Paperless-ngx, Immich, Nextcloud, Docker oder andere Serveranwendungen installiert, kann sich mit dieser Vorgehensweise eine Menge Zeit und Arbeit ersparen. Statt das Betriebssystem jedes Mal neu zu installieren, verwenden wir eine saubere Grundinstallation, aus der wir jederzeit neue, eigenständige virtuelle Maschinen erstellen können.
+> 
+> 00:00 Thema: Linux Debian als Template auf PVE
+> 00:14 Einführung und Erläuterungen zum Thema Debian: Warum Debian?
+> 03:35 Artikel auf meinem Blog, Erläuterungen
+> 04:04 Debian ISO Download auf Proxmox-, PVE-Storage
+> 05:10 Call To Action: Bitte abonnieren Sie meinen Kanal (Mit supergeilem T-Shirt!)
+> 06:00 Anlegen der Proxmox VM "debian-13.8.0-rohling"
+> 10:02 Installation von Debian 13 in der neuen VM
+> 13:50 Start der neuen Debian 13 VM
+> 14:00 Prüfen der IP-Adresse der Debian VM mit "ip a"
+> 14:30 Die neue VM Updaten mit "apt update" danach VM Herunterfahren
+> 14:41 EIn Template aus der VM erzeugen und alle Informationen dazu
+> 15:24 EInen neuen VM-Full-Klon (Full Clone) aus dem Debian-Template erzeugen
+> 16:28 Die Debian VM einrichten, SSH aktivieren und temporär "PermitRootLogin yes"
+> 19:14 Wir brauchen einen SSH-Client - Wir besorgen uns: "KiTTY++" und installieren es
+> 20:22 KiTTY++ starten und die neue Debian VM eintragen und via SSH Verbinden
+> 21:20 SSH-Key für die VM erzeugen und auf die Linux-VM kopieren, einen ppk Schlüssel für KittY erzeugen - SSH Login via SSH-Key
+> 25:16 Anmeldung via Passwort verbieten (PermitRootLogin prohibit-password) und Anmeldung via SSH-Key erlauben 
+> 25:35 SSH-Dienst auf Debian VM neustarten und SSH-Key Zugriff testen
+> 26:21 Der Debian VM eine eigene, feste IP-Adresse geben
+> 28:46 die "resolv.conf" bearbeiten, damit VM internet bekommt - nach reboot resolv.conf überprüfen
+> 29:54 Stop-Backup der neuen Debian VM erstellen - Wichtig!!!
+> 
+> Folgende Themen werden in diesem Video behandelt:
+> 
+> Debian-ISO direkt auf den Proxmox-Server herunterladen
+> Eine virtuelle Maschine erstellen und optimal konfigurieren
+> Debian 13 ohne grafische Benutzeroberfläche installieren
+> Einen Debian-Rohling als Proxmox-Template erstellen
+> Unterschiede zwischen Full Clone und Linked Clone
+> Einen eigenständigen Debian-Server aus dem Template erzeugen
+> SSH-Zugriff einrichten
+> ED25519-SSH-Schlüssel unter Windows erstellen
+> SSH-Schlüssel mit PuTTYgen in das PPK-Format konvertieren
+> KiTTY++ als SSH-Client konfigurieren
+> SSH-Passwortauthentifizierung deaktivieren
+> Eine statische IPv4-Adresse vergeben
+> Hostnamen und DNS-Server konfigurieren
+> Die Netzwerkkonfiguration überprüfen
+> Ein vollständiges Backup unter Proxmox VE erstellen
+> 
+> Am Ende verfügen wir über einen vollständig vorbereiteten Debian-Server, auf dem wir anschließend die gewünschte Serveranwendung installieren können.
+> 
+> Diese Vorgehensweise bildet auch die Grundlage für zahlreiche weitere Serverinstallationen in meinen YouTube-Videos.
+> 
+> 👍 Unterstützen Sie meinen YouTube-Kanal
+> 
+> Wenn Ihnen meine Videos gefallen und Ihnen meine Anleitungen weiterhelfen, würde ich mich sehr über ein kostenloses Abonnement, einen Daumen nach oben oder einen Kommentar freuen. Damit unterstützen Sie mich bei der Erstellung weiterer ausführlicher und praxisorientierter IT-Tutorials.
+> 
+> #ComputerRalle #Debian #Debian13 #Proxmox #ProxmoxVE #Linux #LinuxServer #Homelab #SSH #Virtualisierung 
+> 
+> ###########################################
+> 
+> 📚 Anleitungen & Tutorials
+> 🌐 Website: https://ralf-peter-kleinert.de/
+> 📝 Technikblog: https://blog.ralf-peter-kleinert.de/
+> 
+> 📥 Kostenlose Downloads
+> Software, Anleitungen und weitere Materialien:
+> https://downloads.ralf-peter-kleinert.de/
+> 
+> 📬 Newsletter abonnieren
+> Keine neuen Beiträge und Informationen verpassen:
+> https://ralf-peter-kleinert.de/newsletter.html
+> 
+> ⚖️ RECHTLICHE INFORMATIONEN
+> 
+> 📋 Impressum
+> https://blog.ralf-peter-kleinert.de/impressum
+
+Aktualisiert am: 05.12.2026
